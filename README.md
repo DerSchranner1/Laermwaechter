@@ -1,4 +1,10 @@
+<div align="center">
+
+<img src="logo.svg" width="112" height="112" alt="Logo Lärmwächter">
+
 # Lärmwächter
+
+</div>
 
 Android-App, die im Hintergrund die Umgebungslautstärke misst und warnt, wenn es für das Gehör zu
 laut wird – ähnlich der Geräusche-App der Apple Watch, aber auf geringen Akkuverbrauch ausgelegt.
